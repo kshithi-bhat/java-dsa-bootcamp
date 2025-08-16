@@ -1,0 +1,1 @@
+String fruit = sc.next();
